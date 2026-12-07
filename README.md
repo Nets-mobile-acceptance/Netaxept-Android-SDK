@@ -1,4 +1,4 @@
-# PiA - Netaxept Android SDK v2.7.9
+# PiA - Netaxept Android SDK v2.7.10
 ----
 ![Logo](readme-files/NetsLogo.jpg)
 
@@ -16,7 +16,7 @@ Detailed documentation can be found [here](https://htmlpreview.github.io/?https:
 ----
 In your `build.gradle` application level file, add:
 ```gradle
-implementation('eu.nets.pia:pia-sdk:2.7.9') { transitive = true; changing = true; }
+implementation('eu.nets.pia:pia-sdk:2.7.10') { transitive = true; changing = true; }
 ```
 
 # Frequently Asked Questions
